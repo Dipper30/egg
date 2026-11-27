@@ -1,0 +1,16 @@
+tegg/core/runtime/src/impl/ContextObjectGraph.ts
+  h_2d4e871931e47e 30,36-37,42,44
+tegg/core/runtime/test/ContextObjectGraph.test.ts
+  h_2d4e871931e47e 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6801cbfc1a79aee85a4a7e9cad487bdc617457b1",
+  "prompts": {},
+  "humans": {
+    "h_2d4e871931e47e": {
+      "author": "Dipper30 <ddddipper30@gmail.com>"
+    }
+  }
+}
